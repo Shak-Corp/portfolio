@@ -1,0 +1,226 @@
+/* =====================================================
+   SHASHANK DAKSH — ANIMATIONS
+   ===================================================== */
+
+/* ─── LAUNCH OVERLAY ─── */
+@keyframes ufoEntrance {
+  from { top: -300px; opacity: 0; }
+  to   { top: -80px;  opacity: 1; }
+}
+@keyframes ufoFloat {
+  0%,100% { transform: translateX(-60%) translateY(0) rotate(-2deg); }
+  50%      { transform: translateX(-60%) translateY(-15px) rotate(2deg); }
+}
+@keyframes ringPulse {
+  from { opacity: 0.4; box-shadow: 0 0 10px rgba(0,245,255,0.4); }
+  to   { opacity: 1;   box-shadow: 0 0 30px rgba(0,245,255,0.9); }
+}
+@keyframes lightCycle {
+  0%,100% { opacity: 0.3; transform: scale(0.8); }
+  50%      { opacity: 1;   transform: scale(1.2); box-shadow: 0 0 8px currentColor; }
+}
+@keyframes beamPulse {
+  0%,100% { opacity: 0.3; }
+  50%      { opacity: 0.7; }
+}
+@keyframes rocketLaunchIntro {
+  0%,100% { transform: translateY(0); }
+  50%      { transform: translateY(-12px); }
+}
+@keyframes flameFlicker {
+  0%   { transform: scaleX(1)   scaleY(1); }
+  25%  { transform: scaleX(1.2) scaleY(0.9); }
+  50%  { transform: scaleX(0.9) scaleY(1.1); }
+  75%  { transform: scaleX(1.1) scaleY(0.95); }
+  100% { transform: scaleX(1)   scaleY(1); }
+}
+@keyframes windowGlow {
+  from { box-shadow: 0 0 8px rgba(0,245,255,0.6); }
+  to   { box-shadow: 0 0 20px rgba(0,245,255,1); }
+}
+@keyframes badgePulse {
+  0%,100% { opacity: 0.5; letter-spacing: 6px; }
+  50%      { opacity: 1;   letter-spacing: 8px; }
+}
+
+/* ─── NAV ─── */
+@keyframes navScan {
+  0%   { left: -100%; }
+  100% { left: 100%; }
+}
+
+/* ─── HERO ─── */
+@keyframes fadeSlideDown {
+  from { opacity: 0; transform: translateY(-20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes nebulaDrift {
+  0%   { background-position: 0% 50%; opacity: 0.8; }
+  100% { background-position: 100% 50%; opacity: 1; }
+}
+@keyframes planetFloat {
+  0%,100% { transform: translateY(0) rotate(0deg); }
+  33%      { transform: translateY(-18px) rotate(5deg); }
+  66%      { transform: translateY(-8px) rotate(-3deg); }
+}
+@keyframes asteroidDrift {
+  from { transform: translateX(0) translateY(0) rotate(0deg); opacity: 0; }
+  5%   { opacity: 0.6; }
+  95%  { opacity: 0.6; }
+  to   { transform: translateX(110vw) translateY(-100px) rotate(360deg); opacity: 0; }
+}
+@keyframes heroRocketFloat {
+  0%,100% { transform: translateY(-50%) rotate(-10deg); }
+  50%      { transform: translateY(calc(-50% - 20px)) rotate(-5deg); }
+}
+@keyframes scrollHintFloat {
+  0%,100% { opacity: 0.5; transform: translateX(-50%) translateY(0); }
+  50%      { opacity: 1;   transform: translateX(-50%) translateY(8px); }
+}
+@keyframes scrollArrow {
+  0%,100% { transform: rotate(45deg) translate(0,0); opacity: 0.5; }
+  50%      { transform: rotate(45deg) translate(5px,5px); opacity: 1; }
+}
+
+/* ─── ABOUT ─── */
+@keyframes ringRotate {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+@keyframes avatarFloat {
+  0%,100% { transform: translateY(0) scale(1); }
+  50%      { transform: translateY(-8px) scale(1.05); }
+}
+
+/* ─── MUSIC ─── */
+@keyframes musicBar {
+  from { height: 4px; }
+  to   { height: 36px; }
+}
+@keyframes laughTrack {
+  0%,100% { transform: scaleX(1); opacity: 0.4; }
+  50%      { transform: scaleX(1.2); opacity: 1; }
+}
+
+/* ─── ARTS ─── */
+@keyframes iconWiggle {
+  0%,100% { transform: rotate(0deg) scale(1); }
+  25%      { transform: rotate(-5deg) scale(1.05); }
+  75%      { transform: rotate(5deg) scale(1.05); }
+}
+
+/* ─── FOOTER ─── */
+@keyframes heartBeat {
+  0%,100% { transform: scale(1); }
+  14%      { transform: scale(1.3); }
+  28%      { transform: scale(1); }
+  42%      { transform: scale(1.3); }
+  70%      { transform: scale(1); }
+}
+@keyframes footerRocket {
+  0%,100% { transform: translateY(0) rotate(0deg); }
+  50%      { transform: translateY(-10px) rotate(15deg); }
+}
+@keyframes rocketWiggle {
+  0%,100% { transform: rotate(0deg); }
+  50%      { transform: rotate(20deg) translateX(3px); }
+}
+
+/* ─── STARS / GENERAL ─── */
+@keyframes twinkle {
+  0%,100% { opacity: 0.2; transform: scale(0.8); }
+  50%      { opacity: 1;   transform: scale(1.2); }
+}
+@keyframes shootingStar {
+  from { transform: translateX(0) translateY(0) rotate(-30deg); opacity: 1; width: 0; }
+  to   { transform: translateX(500px) translateY(200px) rotate(-30deg); opacity: 0; width: 200px; }
+}
+
+/* ─── SCAN LINES OVERLAY ─── */
+body::before {
+  content: '';
+  position: fixed; inset: 0;
+  background: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 2px,
+    rgba(0,0,0,0.03) 2px,
+    rgba(0,0,0,0.03) 4px
+  );
+  pointer-events: none;
+  z-index: 9997;
+}
+
+/* ─── PARTICLE ORBITS ─── */
+@keyframes orbitParticle {
+  from { transform: rotate(0deg) translateX(120px) rotate(0deg); }
+  to   { transform: rotate(360deg) translateX(120px) rotate(-360deg); }
+}
+
+/* ─── GLITCH ─── */
+@keyframes glitch1 {
+  0%,100% { clip-path: inset(0 0 95% 0); transform: translateX(0); }
+  20%      { clip-path: inset(30% 0 50% 0); transform: translateX(-5px); }
+  40%      { clip-path: inset(60% 0 20% 0); transform: translateX(5px); }
+  60%      { clip-path: inset(10% 0 70% 0); transform: translateX(-3px); }
+  80%      { clip-path: inset(80% 0 5% 0); transform: translateX(3px); }
+}
+.hero-name {
+  position: relative;
+}
+.hero-name::before {
+  content: 'SHASHANK DAKSH';
+  position: absolute; inset: 0;
+  color: rgba(0,245,255,0.5);
+  animation: glitch1 8s ease-in-out infinite;
+}
+
+/* ─── SECTION STAGGER ─── */
+.section-reveal .skill-card:nth-child(1)  { transition-delay: 0.05s; }
+.section-reveal .skill-card:nth-child(2)  { transition-delay: 0.10s; }
+.section-reveal .skill-card:nth-child(3)  { transition-delay: 0.15s; }
+.section-reveal .skill-card:nth-child(4)  { transition-delay: 0.20s; }
+.section-reveal .skill-card:nth-child(5)  { transition-delay: 0.25s; }
+.section-reveal .skill-card:nth-child(6)  { transition-delay: 0.30s; }
+.section-reveal .skill-card:nth-child(7)  { transition-delay: 0.35s; }
+.section-reveal .skill-card:nth-child(8)  { transition-delay: 0.40s; }
+.section-reveal .skill-card:nth-child(9)  { transition-delay: 0.45s; }
+.section-reveal .skill-card:nth-child(10) { transition-delay: 0.50s; }
+.section-reveal .skill-card:nth-child(11) { transition-delay: 0.55s; }
+.section-reveal .skill-card:nth-child(12) { transition-delay: 0.60s; }
+.section-reveal .project-card:nth-child(1) { transition-delay: 0.1s; }
+.section-reveal .project-card:nth-child(2) { transition-delay: 0.2s; }
+.section-reveal .project-card:nth-child(3) { transition-delay: 0.3s; }
+.section-reveal .project-card:nth-child(4) { transition-delay: 0.4s; }
+
+/* ─── GRID LINES BG ─── */
+#skills, #projects {
+  background-image:
+    linear-gradient(rgba(0,245,255,0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,245,255,0.03) 1px, transparent 1px);
+  background-size: 60px 60px;
+}
+
+/* ─── CORNER DECORATION ─── */
+.section-title::before {
+  content: '◆';
+  font-size: 0.6rem;
+  color: var(--accent2);
+  margin-right: 1rem;
+  vertical-align: middle;
+  animation: iconWiggle 2s ease-in-out infinite;
+}
+
+/* ─── PROGRESS RING (contact card hover) ─── */
+@keyframes spinRing {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.contact-card:hover .contact-icon {
+  animation: iconWiggle 0.5s ease-in-out infinite;
+}
+
+/* ─── LOADING DOTS ─── */
+@keyframes dot1 { 0%,20%,100% { transform: scale(1); opacity: 1; } 10% { transform: scale(1.5); } }
+@keyframes dot2 { 0%,40%,100% { transform: scale(1); opacity: 1; } 20% { transform: scale(1.5); } }
+@keyframes dot3 { 0%,60%,100% { transform: scale(1); opacity: 1; } 40% { transform: scale(1.5); } }

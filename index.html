@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shashank Daksh — Developer · Singer · Comedian</title>
+  <meta name="description" content="Portfolio of Shashank Daksh — Full-Stack Developer, Cybersecurity Enthusiast, Singer & Stand-Up Comedian." />
+  <meta name="author" content="Shashank Daksh" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>" />
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════════ LAUNCH OVERLAY -->
+<div id="launch-overlay">
+  <canvas id="launch-canvas"></canvas>
+  <div class="launch-content">
+    <div class="launch-ufo">
+      <div class="ufo-body">
+        <div class="ufo-dome"></div>
+        <div class="ufo-saucer">
+          <div class="ufo-ring"></div>
+          <div class="ufo-lights">
+            <span></span><span></span><span></span><span></span><span></span>
+          </div>
+        </div>
+        <div class="ufo-beam"></div>
+      </div>
+    </div>
+    <div class="launch-rocket-wrap">
+      <div class="launch-rocket">
+        <div class="rocket-body">
+          <div class="rocket-nose"></div>
+          <div class="rocket-window"></div>
+          <div class="rocket-fin left"></div>
+          <div class="rocket-fin right"></div>
+        </div>
+        <div class="rocket-exhaust">
+          <div class="flame f1"></div>
+          <div class="flame f2"></div>
+          <div class="flame f3"></div>
+        </div>
+      </div>
+    </div>
+    <div class="launch-text">
+      <div class="launch-title">INITIATING LAUNCH SEQUENCE</div>
+      <div class="launch-sub">Mission: <span class="type-effect" id="launch-type"></span></div>
+      <div class="launch-bar"><div class="launch-bar-fill" id="launch-bar"></div></div>
+      <div class="launch-count" id="launch-count">T-10</div>
+    </div>
+    <div class="nasa-badge">★ NASA OPEN IMAGERY ★</div>
+  </div>
+  <!-- Starfield particles rendered by JS -->
+</div>
+
+<!-- ═══════════════════════════════════════════════ NAV -->
+<nav id="main-nav">
+  <div class="nav-logo">
+    <span class="logo-bracket">[</span>
+    <span class="logo-name">SD</span>
+    <span class="logo-bracket">]</span>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#about" data-label="ABOUT">About</a></li>
+    <li><a href="#skills" data-label="SKILLS">Skills</a></li>
+    <li><a href="#projects" data-label="PROJECTS">Projects</a></li>
+    <li><a href="#arts" data-label="ARTS">Arts</a></li>
+    <li><a href="#gallery" data-label="GALLERY">Gallery</a></li>
+    <li><a href="#contact" data-label="CONTACT">Contact</a></li>
+  </ul>
+  <button class="edit-toggle-btn" id="editToggle" title="Toggle Edit Mode">
+    <span class="edit-icon">✎</span>
+    <span class="edit-label">Edit</span>
+  </button>
+  <div class="nav-scanner"></div>
+</nav>
+
+<!-- ═══════════════════════════════════════════════ HERO -->
+<section id="hero">
+  <canvas id="star-canvas"></canvas>
+  <div class="nebula-bg"></div>
+  <div class="hero-floating-rocket">
+    <div class="fr-rocket">
+      <div class="fr-body">
+        <div class="fr-nose"></div>
+        <div class="fr-win"></div>
+        <div class="fr-fin fl"></div>
+        <div class="fr-fin fr"></div>
+      </div>
+      <div class="fr-exhaust">
+        <div class="fr-flame"></div>
+        <div class="fr-flame f2"></div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-ufo-small">
+    <div class="sufo-dome"></div>
+    <div class="sufo-saucer">
+      <span></span><span></span><span></span>
+    </div>
+    <div class="sufo-beam-s"></div>
+  </div>
+  <div class="hero-content" id="hero-content">
+    <div class="hero-greeting">&#x2014; Hello, Universe &#x2014;</div>
+    <h1 class="hero-name">
+      <span class="name-shashank" id="hero-name">SHASHANK DAKSH</span>
+    </h1>
+    <div class="hero-roles" id="hero-roles-display">
+      <span class="role active" data-role="0">Full-Stack Developer</span>
+      <span class="role" data-role="1">Cybersecurity Enthusiast</span>
+      <span class="role" data-role="2">Python · C · Java Programmer</span>
+      <span class="role" data-role="3">Singer &amp; Musician</span>
+      <span class="role" data-role="4">Stand-Up Comedian</span>
+      <span class="role" data-role="5">Space Nerd 🚀</span>
+    </div>
+    <div class="hero-tagline" id="hero-tagline">
+      Building code by day. Breaking hearts on stage by night. Lost in space always.
+    </div>
+    <div class="hero-cta-row">
+      <a href="#projects" class="cta-btn primary">View My Work</a>
+      <a href="#contact" class="cta-btn secondary">Contact Mission Control</a>
+    </div>
+    <div class="hero-coords">
+      <span>LAT: 26.8467°N</span>
+      <span>LON: 80.9462°E</span>
+      <span>ALT: ∞ km</span>
+    </div>
+  </div>
+  <div class="hero-scroll-hint">
+    <div class="scroll-arrow"></div>
+    <span>SCROLL TO EXPLORE</span>
+  </div>
+  <!-- Floating astronauts / planets -->
+  <div class="hero-planet p1"></div>
+  <div class="hero-planet p2"></div>
+  <div class="hero-planet p3"></div>
+  <div class="asteroid a1">🌑</div>
+  <div class="asteroid a2">🪐</div>
+</section>
+
+<!-- ═══════════════════════════════════════════════ ABOUT -->
+<section id="about" class="section-reveal">
+  <div class="section-label">// ABOUT.EXE</div>
+  <div class="container">
+    <h2 class="section-title">About <span class="accent">Me</span></h2>
+    <div class="about-grid">
+      <div class="about-avatar-wrap">
+        <div class="avatar-ring ring1"></div>
+        <div class="avatar-ring ring2"></div>
+        <div class="avatar-ring ring3"></div>
+        <div class="about-avatar">
+          <div class="avatar-inner">
+            <div class="avatar-icon">👨‍🚀</div>
+          </div>
+          <div class="avatar-orbit">
+            <div class="orbit-dot"></div>
+          </div>
+        </div>
+        <div class="avatar-caption">// MISSION SPECIALIST</div>
+      </div>
+      <div class="about-text-block">
+        <div class="about-badge">[ SHASHANK DAKSH · UNIT 001 ]</div>
+        <p class="about-bio editable" id="about-bio" data-key="bio">
+          I'm a developer who writes code the same way I write jokes — dangerously precise with just enough chaos to keep things interesting. Born to debug at 3am, sing at midnight, and make people laugh in between compile errors.
+        </p>
+        <p class="about-bio editable" id="about-bio2" data-key="bio2">
+          I build things that live on the web: full-stack applications, security tools, automation scripts. By night, I pick up a mic — sometimes a guitar, sometimes a stand-up mic — and remind the universe that humans are weird and wonderful.
+        </p>
+        <div class="about-stats-grid">
+          <div class="stat-card editable-card" data-key="stat1">
+            <div class="stat-num" id="stat-projects">20+</div>
+            <div class="stat-label">Projects Shipped</div>
+          </div>
+          <div class="stat-card editable-card" data-key="stat2">
+            <div class="stat-num" id="stat-commits">500+</div>
+            <div class="stat-label">Git Commits</div>
+          </div>
+          <div class="stat-card editable-card" data-key="stat3">
+            <div class="stat-num" id="stat-shows">30+</div>
+            <div class="stat-label">Comedy Shows</div>
+          </div>
+          <div class="stat-card editable-card" data-key="stat4">
+            <div class="stat-num" id="stat-songs">10+</div>
+            <div class="stat-label">Songs Written</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════ SKILLS -->
+<section id="skills" class="section-reveal">
+  <div class="section-label">// SKILLS.SYS</div>
+  <div class="container">
+    <h2 class="section-title">Tech <span class="accent">Arsenal</span></h2>
+    <div class="skills-universe" id="skills-universe">
+      <!-- Skill cards generated by JS from data -->
+    </div>
+    <div id="edit-skills-panel" class="edit-panel hidden">
+      <h3>Edit Skills</h3>
+      <div id="skills-edit-list"></div>
+      <button class="add-item-btn" id="add-skill-btn">+ Add Skill</button>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════ PROJECTS -->
+<section id="projects" class="section-reveal">
+  <div class="section-label">// PROJECTS.LOG</div>
+  <div class="container">
+    <h2 class="section-title">Mission <span class="accent">Logs</span></h2>
+    <div class="projects-grid" id="projects-grid">
+      <!-- Generated by JS -->
+    </div>
+    <div id="edit-projects-panel" class="edit-panel hidden">
+      <h3>Edit Projects</h3>
+      <div id="projects-edit-list"></div>
+      <button class="add-item-btn" id="add-project-btn">+ Add Project</button>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════ ARTS -->
+<section id="arts" class="section-reveal">
+  <div class="section-label">// ARTS.INIT</div>
+  <div class="container">
+    <h2 class="section-title">Beyond <span class="accent">Code</span></h2>
+    <div class="arts-grid">
+      <div class="art-card music-card">
+        <div class="art-card-glow"></div>
+        <div class="art-icon music-note">🎵</div>
+        <div class="music-bars">
+          <span></span><span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span>
+        </div>
+        <h3 class="art-title">Singer &amp; Musician</h3>
+        <p class="art-desc editable" id="music-desc" data-key="music">
+          Music is my second language. I write original songs and cover everything from Bollywood to indie folk. The mic doesn't scare me — bad Wi-Fi does.
+        </p>
+        <div class="art-tags">
+          <span>Original Compositions</span>
+          <span>Covers</span>
+          <span>Live Performances</span>
+        </div>
+      </div>
+      <div class="art-card comedy-card">
+        <div class="art-card-glow"></div>
+        <div class="art-icon">🎤</div>
+        <div class="laugh-tracks">
+          <div class="lt"></div><div class="lt"></div><div class="lt"></div>
+        </div>
+        <h3 class="art-title">Stand-Up Comedian</h3>
+        <p class="art-desc editable" id="comedy-desc" data-key="comedy">
+          Stand-up comedy taught me that timing is everything — whether it's a punchline or a deployment. I turn everyday chaos into laughs. Speciality: developer life, human stupidity, and existential dread — served funny.
+        </p>
+        <div class="art-tags">
+          <span>Live Sets</span>
+          <span>Open Mics</span>
+          <span>College Circuits</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════ GALLERY (NASA) -->
+<section id="gallery" class="section-reveal">
+  <div class="section-label">// GALLERY.NASA</div>
+  <div class="container">
+    <h2 class="section-title">Space <span class="accent">Gallery</span></h2>
+    <p class="gallery-sub">Imagery courtesy of NASA — because the universe deserves a frame.</p>
+    <div class="gallery-strip" id="gallery-strip">
+      <div class="gal-item">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/The_Earth_seen_from_Apollo_17.jpg/800px-The_Earth_seen_from_Apollo_17.jpg" alt="Earth from Apollo 17" loading="lazy" />
+        <div class="gal-caption">Earth — Apollo 17 · NASA</div>
+      </div>
+      <div class="gal-item">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Crab_Nebula.jpg/800px-Crab_Nebula.jpg" alt="Crab Nebula" loading="lazy" />
+        <div class="gal-caption">Crab Nebula · NASA/HST</div>
+      </div>
+      <div class="gal-item">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Single_crystal_quartz_oscillator.jpg/800px-Single_crystal_quartz_oscillator.jpg" alt="Milky Way" loading="lazy" />
+        <div class="gal-caption">Deep Field · NASA/ESA</div>
+      </div>
+      <div class="gal-item">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/NGC_4414_%28NASA-med%29.jpg/800px-NGC_4414_%28NASA-med%29.jpg" alt="NGC 4414" loading="lazy" />
+        <div class="gal-caption">NGC 4414 Galaxy · NASA/HST</div>
+      </div>
+      <div class="gal-item">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Simple_reflector_telescope.jpg/640px-Simple_reflector_telescope.jpg" alt="Pillars of Creation" loading="lazy" />
+        <div class="gal-caption">Space Telescope · NASA</div>
+      </div>
+      <div class="gal-item">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/NASA-HS201427a-HubbleUltraDeepField2014-20140603.jpg/800px-NASA-HS201427a-HubbleUltraDeepField2014-20140603.jpg" alt="Hubble Ultra Deep Field" loading="lazy" />
+        <div class="gal-caption">Hubble Ultra Deep Field · NASA</div>
+      </div>
+      <div class="gal-item">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/FullMoon2010.jpg/800px-FullMoon2010.jpg" alt="Full Moon" loading="lazy" />
+        <div class="gal-caption">Full Moon · NASA</div>
+      </div>
+      <div class="gal-item">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/GoldenGateBridge-001.jpg/800px-GoldenGateBridge-001.jpg" alt="Space" loading="lazy" />
+        <div class="gal-caption">Mission Ground · NASA</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════ CONTACT -->
+<section id="contact" class="section-reveal">
+  <div class="section-label">// CONTACT.COMM</div>
+  <div class="container">
+    <h2 class="section-title">Mission <span class="accent">Control</span></h2>
+    <p class="contact-sub">Open to collaborations, opportunities, and good space puns.</p>
+    <div class="contact-grid">
+      <div class="contact-card" id="contact-email-card">
+        <div class="contact-icon">📡</div>
+        <div class="contact-type">EMAIL</div>
+        <a href="mailto:shashankk_daksh@protonmail.com" class="contact-value editable" id="contact-email" data-key="email">shashankk_daksh@protonmail.com</a>
+      </div>
+      <div class="contact-card">
+        <div class="contact-icon">🛸</div>
+        <div class="contact-type">GITHUB</div>
+        <a href="https://github.com/willgags" target="_blank" class="contact-value editable" id="contact-github" data-key="github">github.com/willgags</a>
+        <div class="org-tag">🏢 Shak-Corp</div>
+      </div>
+      <div class="contact-card">
+        <div class="contact-icon">🌌</div>
+        <div class="contact-type">INSTAGRAM</div>
+        <a href="https://instagram.com/willgags" target="_blank" class="contact-value editable" id="contact-insta" data-key="insta">@willgags</a>
+      </div>
+    </div>
+    <div class="contact-form-wrap">
+      <h3 class="form-title">Send a Transmission</h3>
+      <form class="contact-form" id="contact-form" onsubmit="handleFormSubmit(event)">
+        <div class="form-group">
+          <input type="text" placeholder="Your Name" required />
+          <div class="form-line"></div>
+        </div>
+        <div class="form-group">
+          <input type="email" placeholder="Your Email" required />
+          <div class="form-line"></div>
+        </div>
+        <div class="form-group">
+          <textarea placeholder="Your Message" rows="4" required></textarea>
+          <div class="form-line"></div>
+        </div>
+        <button type="submit" class="cta-btn primary full-width">
+          <span>Launch Message</span>
+          <span class="btn-rocket">🚀</span>
+        </button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════ FOOTER -->
+<footer id="main-footer">
+  <div class="footer-stars"></div>
+  <div class="footer-content">
+    <div class="footer-logo">[ SD ]</div>
+    <p class="footer-tagline">Crafted with <span class="heart">♥</span> + <span class="accent">∞ coffee</span> by Shashank Daksh</p>
+    <p class="footer-copy">© <span id="year"></span> Shashank Daksh · All Rights Reserved · Shak-Corp</p>
+    <div class="footer-links">
+      <a href="https://github.com/willgags" target="_blank">GitHub</a>
+      <a href="https://instagram.com/willgags" target="_blank">Instagram</a>
+      <a href="mailto:shashankk_daksh@protonmail.com">Email</a>
+    </div>
+  </div>
+  <div class="footer-rocket-wrap">
+    <div class="footer-rocket">🚀</div>
+  </div>
+</footer>
+
+<!-- ═══════════════════════════════════════════════ EDIT MODAL -->
+<div class="modal-overlay hidden" id="edit-modal">
+  <div class="modal-box">
+    <button class="modal-close" id="modal-close">✕</button>
+    <h3 id="modal-title">Edit</h3>
+    <div id="modal-body"></div>
+    <div class="modal-actions">
+      <button class="cta-btn primary" id="modal-save">Save</button>
+      <button class="cta-btn secondary" id="modal-cancel">Cancel</button>
+    </div>
+  </div>
+</div>
+
+<!-- Cursor custom -->
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<script src="js/data.js"></script>
+<script src="js/launch.js"></script>
+<script src="js/stars.js"></script>
+<script src="js/render.js"></script>
+<script src="js/animations.js"></script>
+<script src="js/editor.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
